@@ -1,0 +1,16 @@
+# Extra experiment: inversion mutation compared with swap mutation.
+sizes = 16, 32
+budgets = 100000, 500000
+base_seed = 1000
+repetitions = 30
+population = 100
+elite = 2
+tournament_size = 3
+crossover_probability = 0.80
+max_generations = 1000000
+
+config = A, tournament, swap, 0.20
+config = E, tournament, inversion, 0.20
+
+output = results/inversion_runs.csv
+summary = results/inversion_summary.csv
