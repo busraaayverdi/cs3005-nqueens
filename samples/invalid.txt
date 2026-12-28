@@ -1,0 +1,6 @@
+# Must be rejected before any run starts: N = 3 has no solution.
+sizes = 3
+budgets = 1000
+seeds = 1
+random_baseline = 1
+output = samples/should_not_exist.csv

@@ -1,0 +1,23 @@
+# Main experiment. Lines starting with # are comments.
+# Shared settings must stand above the config lines.
+sizes = 4, 8, 16, 32
+budgets = 2000, 20000, 100000, 500000
+base_seed = 1000
+repetitions = 30
+population = 100
+elite = 2
+tournament_size = 3
+crossover_probability = 0.80
+# High on purpose: only the evaluation budget should end a failed run.
+max_generations = 1000000
+
+# config = name, selection, mutation operator, mutation probability
+config = A, tournament, swap, 0.20
+config = B, rank, swap, 0.20
+config = C, tournament, swap, 0.05
+config = D, tournament, swap, 0.50
+random_baseline = 1
+
+output = results/runs.csv
+summary = results/summary.csv
+log = results/generations.csv
