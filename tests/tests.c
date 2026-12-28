@@ -354,6 +354,8 @@ int main(void)
         "board size 3: N = 2 and N = 3 are proven to have no solution, so no search is run.");
     try_experiment("unknown selection name", "sizes=8\nconfig=A,magic,swap,0.1\n",
         "line 2 of 'test_exp.tmp' is not valid");
+    try_experiment("unknown mutation name", "sizes=8\nconfig=A,rank,shake,0.1\n",
+                   "line 2 of 'test_exp.tmp' is not valid");
     try_experiment("two sizes, one budget", "sizes=4,8\nbudgets=10\nseeds=1\noutput=x.csv\nrandom_baseline=1\n",
         "give exactly one budget per board size");
     printf("\n%d tests, %d failed\n", total, failed);
