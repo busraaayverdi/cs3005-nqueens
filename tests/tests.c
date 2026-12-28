@@ -62,6 +62,8 @@ static void test_board(void)
     record_int("boundary", "N = 1 is a trivial solution", "[0]", 1, board_validate(one, 1, NULL, 0));
     int five[] = {0, 2, 4, 1, 3};
     record_int("normal", "Validator accepts a 5-queens solution", "[0,2,4,1,3]", 1, board_validate(five, 5, NULL, 0));
+    int pairs[] = {0, 1, 3, 2};
+    record_int("normal", "Hand-counted conflicts on a second board", "[0,1,3,2]", 2, board_conflicts(pairs, 4));
 }
 
 /* Validator and conflict counter are separate code: they must agree. */
