@@ -278,8 +278,9 @@ int experiment_run(const Experiment *e, char *msg, size_t size)
                 write_stats(sum, fails, losses);
                 fprintf(sum, "\n");
             }
-            printf("N=%-3d config=%-8s solved %d of %d runs\n",
-                   cfg.board_size, name, wins, e->seed_count);
+            printf("N=%-3d config=%-8s solved %d of %d runs (%.1f%%)\n",
+                   cfg.board_size, name, wins, e->seed_count,
+                   100.0 * wins / e->seed_count);
         }
     }
     ok = 1;
