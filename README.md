@@ -35,6 +35,20 @@ Choose `1` to change N or any parameter, `5` and `1 3 0 2` to try the validator.
 `./nqueens batch experiments/main.txt`. The file format is explained by the comments inside it.
 `seeds = 5, 17, 99` can replace `base_seed` and `repetitions`.
 
+## Inversion experiment
+This extra experiment compares swap mutation (A) with inversion mutation (E).
+All other settings and the 30 seeds are the same.
+
+./nqueens batch experiments/inversion.txt
+
+| N | A: swap | E: inversion |
+|---|---|---|
+| 16 | 22 of 30 solved | 14 of 30 solved |
+| 32 | 30 of 30 solved | 1 of 30 solved |
+Swap mutation solved more boards at both sizes. A possible reason is that swap
+moves only two queens, while inversion can move many queens at once and break
+a board that is almost solved. We did not test this reason directly.
+
 ## Sample files (`samples/`)
 ```
 ./nqueens batch samples/quick.txt     # small experiment, about a second
