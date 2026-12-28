@@ -136,6 +136,12 @@ static void test_operators(void)
     snprintf(text, sizeof text, "%d %d %d %d %d %d", child[0], child[1], child[2], child[3], child[4], child[5]);
     record("normal", "OX matches the hand-worked example",
            "keep 0 1 2 3 4 5; fill 5 3 1 0 2 4; cut 2..3", "1 0 2 3 4 5", text);
+    int keep2[] = {4, 0, 3, 1, 5, 2}, fill2[] = {1, 2, 5, 0, 4, 3};
+    crossover_ox_at(keep2, fill2, child, 6, 1, 2);
+    snprintf(text, sizeof text, "%d %d %d %d %d %d", child[0], child[1], child[2],
+             child[3], child[4], child[5]);
+    record("normal", "OX matches a second worked example",
+           "keep 4 0 3 1 5 2; fill 1 2 5 0 4 3; cut 1..2", "5 0 3 4 1 2", text);
 }
 
 static void test_probabilities(void)
