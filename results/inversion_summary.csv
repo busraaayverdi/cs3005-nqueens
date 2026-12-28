@@ -1,0 +1,5 @@
+n,config,budget,runs,successes,success_rate_percent,evals_mean_successful_only,evals_sd_successful_only,evals_median_successful_only,time_ms_mean_all,time_ms_sd_all,time_ms_median_all,conflicts_mean_failed_only,conflicts_sd_failed_only,conflicts_median_failed_only
+16,A,100000,30,22,73.3,16799.818,25803.268,4624.500,14.873,18.682,4.878,1.000,0.000,1.000
+16,E,100000,30,14,46.7,26612.929,24553.854,22167.500,22.539,13.617,30.433,1.000,0.000,1.000
+32,A,500000,30,30,100.0,106432.133,104162.432,71161.500,100.000,97.248,68.131,,,
+32,E,500000,30,1,3.3,307788.000,,307788.000,453.721,38.572,458.967,2.069,0.799,2.000
