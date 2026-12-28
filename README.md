@@ -1,6 +1,6 @@
 # N-Queens Genetic Algorithm Solver (CS3005 Term Project 3)
 
-Büşra Ayverdi, Deniz Destina Pala
+Büşra Ayverdi (230-201-064), Deniz Destina Pala (230-201-043)
 
 ## Requirements
 GCC (C11) and GNU Make. No other library is needed.
@@ -73,7 +73,7 @@ Swap mutation solved more boards at both sizes. A possible reason is that swap m
 | `tests/tests.c` | automatic tests |
 | `experiments/` | experiment settings and plan |
 | `tests/TEST_RESULTS.md` | input, expected, actual and result of every test |
-| `docs/Report.docx` | technical report |
+| `docs/Report.pdf`, `docs/Report.docx` | technical report |
 | `results/` | raw runs, summary, per-generation log |
 
 ## Design decisions
