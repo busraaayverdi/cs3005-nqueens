@@ -4,6 +4,7 @@
 |---|---|
 | Claude (Anthropic) | Explained the project requirements; generated the first version of the C source code and tests, the experiment settings and the chart script; ran the tests and the experiment; suggested the later code, test and README changes that we applied; drafted the report |
 | Google Antigravity | Produced a separate earlier version, which is not used in this submission; reviewed a late version of this project and pointed out a missing Makefile and empty table cells |
+| Google Gemini | Reviewed the final report and charts; its comments were checked against the CSV files with Claude, and the run counts and the Table 2 caption were clarified |
 
 **How the output was checked:** 55 automatic tests including hand-calculated examples; compiler
 warnings and memory checkers; the full experiment repeated on Ubuntu and Windows with identical results except for time;

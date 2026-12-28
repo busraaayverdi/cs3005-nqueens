@@ -16,3 +16,5 @@ This table lists our own work on the project. We chose the project and planned t
 | Inversion experiment described in the README | Deniz | Büşra (repeated the experiment) | `README.md`, commits 8dfd29d and c677799 |
 | Build, tests and full experiment on Windows | Büşra |  | Result files, `tests/TEST_RESULTS.md` |
 | Manual validator checks in the menu | Büşra |  | AI-use statement |
+
+Repository: https://github.com/busraaayverdi/cs3005-nqueens. Deniz's commits appear there under the GitHub name `denizdestinapala03-tech`.
