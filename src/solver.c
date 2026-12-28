@@ -178,6 +178,7 @@ void result_print(FILE *f, const char *method, const GAConfig *c, const RunResul
     fprintf(f, "Best conflicts     : %d\n", r->best.conflicts);
     fprintf(f, "Generations        : %d\n", r->generations);
     fprintf(f, "Evaluations        : %ld of %ld\n", r->evaluations, c->max_evaluations);
+    fprintf(f, "Budget used        : %.1f%%\n", 100.0 * (double)r->evaluations / (double)c->max_evaluations);
     fprintf(f, "Elapsed time       : %.3f ms\n", r->elapsed_ms);
     fprintf(f, "Configuration      : N=%d seed=%llu", c->board_size, (unsigned long long)c->seed);
     if (strcmp(method, "Random search") != 0)
