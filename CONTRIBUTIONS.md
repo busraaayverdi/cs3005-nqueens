@@ -14,7 +14,7 @@ This table lists our own work on the project. We chose the project and planned t
 | New test T21: second OX example, worked by hand | Deniz | Büşra | `tests/tests.c`, commit a13801d |
 | New test T54: unknown mutation name is rejected | Deniz | Büşra (ran the test) | `tests/tests.c`, commit 90ed82b |
 | Inversion experiment described in the README | Deniz | Büşra (repeated the experiment) | `README.md`, commits 8dfd29d and c677799 |
-| Build, tests and full experiment on Windows | Büşra |  | Result files, `tests/TEST_RESULTS.md` |
-| Manual validator checks in the menu | Büşra |  | AI-use statement |
+| Build, tests and full experiment on Windows | Büşra | Deniz (ran the tests) | Result files, `tests/TEST_RESULTS.md` |
+| Manual validator checks in the menu | Büşra | Deniz (repeated the checks) | AI-use statement |
 
 Repository: https://github.com/busraaayverdi/cs3005-nqueens. Deniz's commits appear there under the GitHub name `denizdestinapala03-tech`.
